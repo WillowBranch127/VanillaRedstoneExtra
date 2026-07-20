@@ -1,0 +1,59 @@
+{
+  "variants": {
+    "facing=north,placement=bottom": {
+      "model": "vanilla_redstone_extra:block/placer"
+    },
+    "facing=north,placement=top": {
+      "model": "vanilla_redstone_extra:block/placer",
+      "y": 180,
+      "x": 180
+    },
+
+    "facing=south,placement=bottom": {
+      "model": "vanilla_redstone_extra:block/placer",
+      "y": 180
+    },
+    "facing=south,placement=top": {
+      "model": "vanilla_redstone_extra:block/placer",
+      "x": 180
+    },
+
+    "facing=east,placement=bottom": {
+      "model": "vanilla_redstone_extra:block/placer",
+      "y": 90
+    },
+    "facing=east,placement=top": {
+      "model": "vanilla_redstone_extra:block/placer",
+      "y": 270,
+      "x": 180
+    },
+
+    "facing=west,placement=bottom": {
+      "model": "vanilla_redstone_extra:block/placer",
+      "y": 270
+    },
+    "facing=west,placement=top": {
+      "model": "vanilla_redstone_extra:block/placer",
+      "y": 90,
+      "x": 180
+    },
+
+
+    "facing=up,placement=bottom": {
+      "model": "vanilla_redstone_extra:block/placer_vertical"
+    },
+    "facing=up,placement=top": {
+      "model": "vanilla_redstone_extra:block/placer_vertical_large"
+    },
+
+
+    "facing=down,placement=bottom": {
+      "model": "vanilla_redstone_extra:block/placer_vertical_large",
+      "x": 180
+    },
+    "facing=down,placement=top": {
+      "model": "vanilla_redstone_extra:block/placer_vertical",
+      "x": 180
+    }
+  }
+}

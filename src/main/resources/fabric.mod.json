@@ -1,8 +1,8 @@
 {
 	"schemaVersion": 1,
-	"id": "modid",
+	"id": "vanilla_redstone_extra",
 	"version": "${version}",
-	"name": "Example Mod",
+	"name": "Vanilla Redstone Extra",
 	"description": "This is an example description! Tell everyone what your mod is about!",
 	"authors": [
 		"Me!"
@@ -16,16 +16,17 @@
 	"environment": "*",
 	"entrypoints": {
 		"main": [
-			"com.example.ExampleMod"
+			"com.lsz.vanillaredstoneextra.VanillaRedstoneExtra"
 		],
 		"client": [
-			"com.example.client.ExampleModClient"
+			"com.lsz.vanillaredstoneextra.client.VanillaRedstoneExtraClient",
+			"com.lsz.vanillaredstoneextra.client.ModScreens"
 		]
 	},
 	"mixins": [
-		"modid.mixins.json",
+		"vanilla_redstone_extra.mixins.json",
 		{
-			"config": "modid.client.mixins.json",
+			"config": "vanilla_redstone_extra.client.mixins.json",
 			"environment": "client"
 		}
 	],
