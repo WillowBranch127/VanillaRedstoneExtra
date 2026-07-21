@@ -246,7 +246,7 @@ public class PlacerBlockEntity extends BaseContainerBlockEntity {
                 SoundEvents.DISPENSER_FAIL,
                 SoundSource.BLOCKS,
                 1.0F,
-                1.0F
+                1.2F
         );
 
     }
@@ -418,25 +418,32 @@ public class PlacerBlockEntity extends BaseContainerBlockEntity {
         switch (facing) {
 
             case NORTH ->
-                    fakePlayer.setYRot(180);
-
-            case SOUTH ->
                     fakePlayer.setYRot(0);
 
-            case WEST ->
-                    fakePlayer.setYRot(90);
+            case SOUTH ->
+                    fakePlayer.setYRot(180);
 
-            case EAST ->
+            case WEST ->
                     fakePlayer.setYRot(-90);
 
+            case EAST ->
+                    fakePlayer.setYRot(90);
+
             case UP ->
-                    fakePlayer.setXRot(-90);
+                    fakePlayer.setXRot(90);
 
             case DOWN ->
-                    fakePlayer.setXRot(90);
+                    fakePlayer.setXRot(-90);
 
         }
 
+
+        fakePlayer.setYHeadRot(
+                fakePlayer.getYRot()
+        );
+
+        fakePlayer.yHeadRotO =
+                fakePlayer.getYRot();
 
         fakePlayer.setItemInHand(
                 InteractionHand.MAIN_HAND,

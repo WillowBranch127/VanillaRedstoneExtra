@@ -111,14 +111,15 @@ public class PlacerBlock extends BaseEntityBlock {
 
             placement = Placement.BOTTOM;
 
-        } else if (clicked == Direction.DOWN) {
+        } else if (clicked == Direction.DOWN && facing != Direction.DOWN) {
 
             placement = Placement.TOP;
 
-        } else {
-
+        } else if (facing != Direction.DOWN) {
             placement = Placement.BOTTOM;
 
+        } else {
+            placement = Placement.TOP;
         }
 
 
@@ -205,11 +206,32 @@ public class PlacerBlock extends BaseEntityBlock {
     ) {
 
         if (!level.isClientSide()
-                && level.getBlockEntity(pos) instanceof PlacerBlockEntity placer) {
+                && level.getBlockEntity(pos) instanceof PlacerBlockEntity placer
+                && !player.isShiftKeyDown()) {
 
             player.openMenu(placer);
 
         }
+        else if(!level.isClientSide()
+                && level.getBlockEntity(pos) instanceof PlacerBlockEntity placer
+                && player.isShiftKeyDown()){
+            Placement placement =
+                    state.getValue(PLACEMENT);
+
+
+            level.setBlock(
+                    pos,
+                    state.setValue(
+                            PLACEMENT,
+                            placement == Placement.TOP
+                                    ? Placement.BOTTOM
+                                    : Placement.TOP
+                    ),
+                    Block.UPDATE_ALL
+            );
+
+        }
+
 
         return InteractionResult.SUCCESS;
     }
