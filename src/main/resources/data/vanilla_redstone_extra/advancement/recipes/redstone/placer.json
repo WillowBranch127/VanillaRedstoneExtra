@@ -1,0 +1,25 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_dispenser": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "minecraft:dispenser"
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "has_dispenser"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "vanilla_redstone_extra:placer"
+    ]
+  }
+}
