@@ -3,13 +3,13 @@
 	"id": "vanilla_redstone_extra",
 	"version": "${version}",
 	"name": "Vanilla Redstone Extra",
-	"description": "This is an example description! Tell everyone what your mod is about!",
+	"description": "A vanilla-like Minecraft mod that adds extra redstone features.",
 	"authors": [
-		"Me!"
+		"Willow_Branch127"
 	],
 	"contact": {
-		"homepage": "https://fabricmc.net/",
-		"sources": "https://github.com/FabricMC/fabric-example-mod"
+		"homepage": "https://github.com/WillowBranch127/VanillaRedstoneExtra",
+		"sources": "https://github.com/WillowBranch127/VanillaRedstoneExtra"
 	},
 	"license": "CC0-1.0",
 	"icon": "assets/modid/icon.png",
@@ -32,7 +32,7 @@
 	],
 	"depends": {
 		"fabricloader": ">=0.19.3",
-		"minecraft": "~26.2",
+		"minecraft": ">=26.1",
 		"java": ">=25",
 		"fabric-api": "*"
 	}
