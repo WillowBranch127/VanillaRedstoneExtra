@@ -11,7 +11,7 @@
 		"homepage": "https://github.com/WillowBranch127/VanillaRedstoneExtra",
 		"sources": "https://github.com/WillowBranch127/VanillaRedstoneExtra"
 	},
-	"license": "CC0-1.0",
+	"license": "MIT",
 	"icon": "assets/modid/icon.png",
 	"environment": "*",
 	"entrypoints": {
